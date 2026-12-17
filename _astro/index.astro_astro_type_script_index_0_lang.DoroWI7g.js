@@ -1,1 +1,0 @@
-import"./_id_.astro_astro_type_script_index_1_lang.DtNaBqHn.js";import"./discovery.BY0TgNRm.js";import"./favorites.D0KKeTKd.js";import"./cart.0vrSf-4s.js";import"./products.DOnQtv_R.js";import"./supabase.By9mfVbi.js";import"./priceDisplay.D91dKBi7.js";
